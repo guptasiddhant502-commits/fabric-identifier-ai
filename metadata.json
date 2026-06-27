@@ -1,0 +1,6 @@
+{
+  "name": "Fabric Identifier",
+  "description": "Identify any fabric in the world with AI, including fiber composition, weave/knit, care instructions, and history with offline caching.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
